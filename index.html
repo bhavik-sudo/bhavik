@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhavik Gajjar — Project Manager &amp; Technical Lead</title>
+<meta name="description" content="Bhavik Gajjar — Project Manager and Technical Lead with 11+ years in software, AI, AWS and business automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf4ff;--ink:#14161f;--mute:#4a5068;--card:#fff;--yel:#ffd23f;--cor:#ff6b6b;--blu:#4f8cff;--min:#35d6a2;--pur:#a78bfa;--sh:5px 5px 0 var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6;overflow-x:hidden;
+background-image:radial-gradient(circle at 12% 8%,rgba(255,210,63,.35),transparent 28%),radial-gradient(circle at 92% 20%,rgba(167,139,250,.3),transparent 30%),radial-gradient(circle at 70% 85%,rgba(53,214,162,.25),transparent 30%)}
+a{color:inherit}
+h1,h2,h3{font-family:Outfit,sans-serif;line-height:1.05;letter-spacing:-.02em}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+/* nav */
+.nav{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1120px;padding:0 22px}
+.nav div{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:9px 12px 9px 16px;box-shadow:3px 3px 0 var(--ink)}
+.logo{font-family:Outfit;font-weight:800;font-size:18px;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--yel);border:2px solid var(--ink);display:grid;place-items:center;font-style:normal;font-size:13px}
+.links{display:flex;gap:2px}
+.links a{padding:6px 12px;border-radius:10px;font-weight:500;font-size:14px;text-decoration:none}
+.links a:hover{background:var(--yel)}
+.nb{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border-radius:11px;border:2px solid var(--ink);background:var(--min);cursor:pointer}
+.nb:hover{transform:translateY(-1px)}
+@media(max-width:760px){.links{display:none}}
+/* buttons */
+.btn{font:inherit;font-weight:700;font-size:15px;display:inline-flex;gap:8px;align-items:center;padding:12px 20px;border-radius:14px;border:2px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:.12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.y{background:var(--yel)}.btn.c{background:var(--cor);color:#fff}.btn.b{background:var(--blu);color:#fff}.btn.m{background:var(--min)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;padding:60px 0 30px;align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:36px}}
+.sticker{display:inline-block;font-weight:700;font-size:13px;padding:5px 14px;border-radius:99px;border:2px solid var(--ink);background:var(--min);transform:rotate(-2deg)}
+.hero h1{font-size:clamp(40px,6vw,76px);font-weight:800;margin:20px 0 14px}
+.hero h1 mark{background:linear-gradient(transparent 58%,var(--yel) 58%);color:inherit;padding:0 4px}
+.role{font-family:Outfit;font-size:clamp(22px,3vw,32px);font-weight:700;margin-bottom:14px}
+.role span{color:var(--blu);border-bottom:4px solid var(--cor)}
+.role em{display:inline-block;width:3px;height:.9em;background:var(--ink);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{font-size:18px;color:var(--mute);max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.open{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.open span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:99px;border:2px solid var(--ink);background:#fff}
+.open span:before{content:"● ";color:var(--min)}
+/* player card */
+.pc{background:#fff;border:2px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);padding:20px;transform:rotate(2deg);transition:.3s}
+.pc:hover{transform:rotate(0)}
+.pc .top{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:12px;letter-spacing:.08em;margin-bottom:14px}
+.pc .top b{background:var(--cor);color:#fff;border:2px solid var(--ink);border-radius:8px;padding:1px 9px}
+.av{aspect-ratio:1;border-radius:18px;border:2px solid var(--ink);background:linear-gradient(135deg,var(--blu),var(--pur));display:grid;place-items:center;font-family:Outfit;font-weight:800;font-size:84px;color:#fff;overflow:hidden;margin-bottom:14px}
+.av img{width:100%;height:100%;object-fit:cover}
+.pc h3{font-size:24px}
+.pc .sub{font-size:14px;color:var(--mute);margin-bottom:12px}
+.xp{height:16px;border:2px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden}
+.xp i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--min) 0 10px,#2bc593 10px 20px);transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.pc small{display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-top:6px}
+/* marquee */
+.mq{margin-top:40px;border-block:2px solid var(--ink);background:var(--yel);overflow:hidden;padding:10px 0;transform:rotate(-1deg)}
+.mq div{display:inline-block;white-space:nowrap;animation:mq 30s linear infinite;font-family:Outfit;font-weight:700;font-size:18px}
+.mq span{margin:0 18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:84px 0 0}
+.sh{display:flex;align-items:center;gap:14px;margin-bottom:30px;flex-wrap:wrap}
+.sh h2{font-size:clamp(34px,5vw,56px);font-weight:800}
+.sh .no{font-family:Outfit;font-weight:800;border:2px solid var(--ink);background:var(--cor);color:#fff;border-radius:12px;padding:2px 12px;transform:rotate(-4deg)}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;box-shadow:var(--sh);padding:22px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:22px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.about p{font-size:17px;color:var(--mute);margin-bottom:12px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px dashed #cfd6ea;font-size:15px}
+.facts div:last-child{border:0}
+.facts span{color:var(--mute)}.facts b{text-align:right}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.sk h3{font-size:22px;margin-bottom:14px}
+.skill{display:inline-block;margin:0 8px 9px 0;padding:3px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;font-weight:500;font-size:14px;transition:.12s}
+.skill:hover{background:var(--yel);transform:translateY(-2px)}
+.pips{display:flex;gap:4px}
+.pips i{width:14px;height:14px;border-radius:4px;border:2px solid var(--ink);background:#fff}
+.pips i.on{background:var(--blu)}
+.skill:hover .pips i.on{background:var(--cor)}
+/* projects */
+.pj{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.proj{display:flex;flex-direction:column;gap:10px;transition:.15s;position:relative}
+.proj:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.proj .q{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--mute)}
+.proj h3{font-size:25px}
+.proj p{color:var(--mute);font-size:15px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:12px;font-weight:700;padding:2px 10px;border-radius:8px;border:2px solid var(--ink)}
+.tags span:nth-child(4n+1){background:var(--yel)}.tags span:nth-child(4n+2){background:var(--min)}.tags span:nth-child(4n+3){background:var(--pur);color:#fff}.tags span:nth-child(4n){background:var(--cor);color:#fff}
+.proj .ln{margin-top:auto;display:flex;gap:10px}
+.proj .ln a{font-weight:700;font-size:14px;text-decoration:none;border-bottom:3px solid var(--blu)}
+.proj .ln a:hover{background:var(--yel)}
+/* timeline */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.tl{border-left:3px solid var(--ink);margin-left:8px;padding-left:22px}
+.ti{position:relative;padding-bottom:20px}
+.ti:before{content:"";position:absolute;left:-33px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--yel);border:3px solid var(--ink)}
+.ti b{font-family:Outfit;font-size:19px;display:block;line-height:1.2}
+.ti .m{color:var(--blu);font-weight:700;font-size:13px}
+.ti p{color:var(--mute);font-size:15px;margin-top:2px}
+.ach li{list-style:none;padding:8px 0 8px 32px;position:relative;border-bottom:2px dashed #cfd6ea}
+.ach li:last-child{border:0}
+.ach li:before{content:"🏅";position:absolute;left:0}
+/* contact */
+.ct{background:var(--ink);color:#fff;border-radius:28px;padding:48px 28px;text-align:center;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--blu)}
+.ct h2{font-size:clamp(34px,6vw,64px);margin-bottom:12px}
+.ct h2 mark{background:var(--yel);color:var(--ink);padding:0 10px;border-radius:10px}
+.ct p{color:#c9cfe8;max-width:480px;margin:0 auto 24px}
+.ct .cta{justify-content:center;margin:0}
+footer{text-align:center;padding:40px 0 50px;color:var(--mute);font-size:14px}
+/* editor */
+.ed{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);background:#fff;border-left:2px solid var(--ink);z-index:80;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column}
+.ed.open{transform:none;box-shadow:-20px 0 60px rgba(0,0,0,.25)}
+.ed header{padding:16px 18px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:center;background:var(--yel)}
+.ed header b{font-family:Outfit;font-size:20px}
+.ed .body{padding:16px 18px;overflow:auto;flex:1}
+.ed label{display:block;font-size:12px;font-weight:700;margin:12px 0 4px;letter-spacing:.04em}
+.ed label small{font-weight:400;color:var(--mute);display:block;letter-spacing:0}
+.ed input,.ed textarea{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:10px;border:2px solid var(--ink);background:#fff;outline:0}
+.ed input:focus,.ed textarea:focus{box-shadow:3px 3px 0 var(--blu)}
+.ed textarea{resize:vertical;font-family:ui-monospace,Consolas,monospace;font-size:13px}
+.ed .foot{padding:12px 18px;border-top:2px solid var(--ink);display:flex;gap:8px;flex-wrap:wrap;background:#f6f8ff}
+.ed .foot .btn{padding:8px 14px;font-size:13px}
+.ed h4{font-family:Outfit;font-size:16px;margin:20px 0 2px;padding-top:12px;border-top:2px dashed #cfd6ea}
+.scrim{position:fixed;inset:0;background:rgba(20,22,31,.4);z-index:70;display:none}
+.scrim.on{display:block}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sample{background:var(--yel);border-bottom:2px solid var(--ink);text-align:center;font-size:14px;font-weight:500;padding:7px 12px}
+.sample button{font:inherit;font-weight:700;border:0;background:none;text-decoration:underline;cursor:pointer}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:150}
+body[data-export] .nb,body[data-export] .ed,body[data-export] .scrim,body[data-export] .sample{display:none!important}
+.rv{opacity:0;transform:translateY(22px);transition:.6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="nav"><div>
+  <a class="logo" href="#top"><i id="lg">BG</i><span id="lgn">Bhavik Gajjar</span></a>
+  <nav class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Expertise</a><a href="#journey">Career</a><a href="#contact">Contact</a></nav>
+  <button class="nb" id="cust">✎ Customize</button>
+</div></div>
+
+<main id="top" class="w">
+  <header class="hero">
+    <div>
+      <span class="sticker" id="stk">🧭 11+ years in software</span>
+      <h1 id="h1">Hi, I'm <mark>Bhavik</mark> 👋</h1>
+      <div class="role">I'm a <span id="rl">Project Manager</span><em></em></div>
+      <p class="lead" id="tag">Project Manager and Technical Lead who leads cross-functional teams delivering web apps, CRM systems, automation and AI-powered products for international clients.</p>
+      <div class="cta" id="hcta"><a class="btn y" href="#projects">What I deliver →</a><a class="btn" href="#contact" id="hire">Let's talk 🎉</a></div>
+      <div class="open" id="open"><span>Leadership roles</span><span>Consulting</span><span>International clients</span></div>
+    </div>
+    <aside class="pc">
+      <div class="top"><span>PLAYER 01</span><b id="lvl">LVL 4 · MANAGER</b></div>
+      <div class="av" id="av">BG</div>
+      <h3 id="pn">Bhavik Gajjar</h3>
+      <div class="sub" id="ps">Project Manager · Logieagle Private Limited</div>
+      <div class="xp"><i id="xp" style="width: 100%;"></i></div>
+      <small><span>career level unlocked</span><span id="xpt">11+ years · Level 4</span></small>
+    </aside>
+  </header>
+</main>
+
+<div class="mq"><div id="mq"><span>★ Agile project management</span><span>★ SDLC ownership</span><span>★ Requirements analysis</span><span>★ Technical architecture</span><span>★ Resource planning</span><span>★ Risk management</span><span>★ Client communication</span><span>★ Code reviews &amp; QA</span><span>★ Hiring &amp; mentoring</span><span>★ Generative AI</span><span>★ OpenAI API</span><span>★ Anthropic Claude API</span><span>★ AI agents</span><span>★ Chatbots</span><span>★ Prompt engineering</span><span>★ Document processing</span><span>★ LLM evaluation</span><span>★ Hallucination detection</span><span>★ EC2</span><span>★ RDS</span><span>★ S3</span><span>★ SQS</span><span>★ Lambda</span><span>★ IAM</span><span>★ CloudWatch</span><span>★ Serverless</span><span>★ Database migration</span><span>★ Security</span><span>★ PHP</span><span>★ Laravel</span><span>★ CodeIgniter</span><span>★ Python</span><span>★ Django</span><span>★ FastAPI</span><span>★ JavaScript</span><span>★ API integrations</span><span>★ WordPress</span><span>★ WooCommerce</span><span>★ Magento</span><span>★ Microsoft Power Automate</span><span>★ Technical SEO</span><span>★ Core Web Vitals</span><span>★ Structured data</span><span>★ Sitemaps</span><span>★ Business development</span><span>★ Digital transformation</span><span>★ Open to work</span><span>★ Agile project management</span><span>★ SDLC ownership</span><span>★ Requirements analysis</span><span>★ Technical architecture</span><span>★ Resource planning</span><span>★ Risk management</span><span>★ Client communication</span><span>★ Code reviews &amp; QA</span><span>★ Hiring &amp; mentoring</span><span>★ Generative AI</span><span>★ OpenAI API</span><span>★ Anthropic Claude API</span><span>★ AI agents</span><span>★ Chatbots</span><span>★ Prompt engineering</span><span>★ Document processing</span><span>★ LLM evaluation</span><span>★ Hallucination detection</span><span>★ EC2</span><span>★ RDS</span><span>★ S3</span><span>★ SQS</span><span>★ Lambda</span><span>★ IAM</span><span>★ CloudWatch</span><span>★ Serverless</span><span>★ Database migration</span><span>★ Security</span><span>★ PHP</span><span>★ Laravel</span><span>★ CodeIgniter</span><span>★ Python</span><span>★ Django</span><span>★ FastAPI</span><span>★ JavaScript</span><span>★ API integrations</span><span>★ WordPress</span><span>★ WooCommerce</span><span>★ Magento</span><span>★ Microsoft Power Automate</span><span>★ Technical SEO</span><span>★ Core Web Vitals</span><span>★ Structured data</span><span>★ Sitemaps</span><span>★ Business development</span><span>★ Digital transformation</span><span>★ Open to work</span><span>★ Agile project management</span><span>★ SDLC ownership</span><span>★ Requirements analysis</span><span>★ Technical architecture</span><span>★ Resource planning</span><span>★ Risk management</span><span>★ Client communication</span><span>★ Code reviews &amp; QA</span><span>★ Hiring &amp; mentoring</span><span>★ Generative AI</span><span>★ OpenAI API</span><span>★ Anthropic Claude API</span><span>★ AI agents</span><span>★ Chatbots</span><span>★ Prompt engineering</span><span>★ Document processing</span><span>★ LLM evaluation</span><span>★ Hallucination detection</span><span>★ EC2</span><span>★ RDS</span><span>★ S3</span><span>★ SQS</span><span>★ Lambda</span><span>★ IAM</span><span>★ CloudWatch</span><span>★ Serverless</span><span>★ Database migration</span><span>★ Security</span><span>★ PHP</span><span>★ Laravel</span><span>★ CodeIgniter</span><span>★ Python</span><span>★ Django</span><span>★ FastAPI</span><span>★ JavaScript</span><span>★ API integrations</span><span>★ WordPress</span><span>★ WooCommerce</span><span>★ Magento</span><span>★ Microsoft Power Automate</span><span>★ Technical SEO</span><span>★ Core Web Vitals</span><span>★ Structured data</span><span>★ Sitemaps</span><span>★ Business development</span><span>★ Digital transformation</span><span>★ Open to work</span></div></div>
+
+<div class="w">
+  <section id="about" class="rv in">
+    <div class="sh"><span class="no">01</span><h2>About me</h2></div>
+    <div class="about"><div class="card" id="abt"><p>I started in 2015 as a PHP developer and grew through every layer of delivery: Senior Web Developer, Technical Lead and now Project Manager at Logieagle. That path means I can talk to clients about outcomes and to engineers about architecture.</p><p>I manage the full lifecycle: requirements, planning, resourcing, delivery and support. I still get hands-on with AWS, LLM integrations and automation when a project needs it, and I interview candidates and mentor my team.</p></div><div class="card facts" id="facts"><div><span>Company</span><b>Logieagle Private Limited</b></div><div><span>Role</span><b>Project Manager</b></div><div><span>Experience</span><b>11+ years (since 2015)</b></div><div><span>Location</span><b>Ahmedabad Area, India</b></div><div><span>Education</span><b>Master's in Information Technology</b></div><div><span>Languages</span><b>English, Hindi, Gujarati</b></div></div></div>
+  </section>
+  <section id="skills" class="rv in">
+    <div class="sh"><span class="no">02</span><h2>Skills</h2></div>
+    <div class="sk" id="skg"><div class="card"><h3>Leadership</h3><span class="skill"><span>Agile project management</span></span><span class="skill"><span>SDLC ownership</span></span><span class="skill"><span>Requirements analysis</span></span><span class="skill"><span>Technical architecture</span></span><span class="skill"><span>Resource planning</span></span><span class="skill"><span>Risk management</span></span><span class="skill"><span>Client communication</span></span><span class="skill"><span>Code reviews &amp; QA</span></span><span class="skill"><span>Hiring &amp; mentoring</span></span></div><div class="card"><h3>AI &amp; LLM</h3><span class="skill"><span>Generative AI</span></span><span class="skill"><span>OpenAI API</span></span><span class="skill"><span>Anthropic Claude API</span></span><span class="skill"><span>AI agents</span></span><span class="skill"><span>Chatbots</span></span><span class="skill"><span>Prompt engineering</span></span><span class="skill"><span>Document processing</span></span><span class="skill"><span>LLM evaluation</span></span><span class="skill"><span>Hallucination detection</span></span></div><div class="card"><h3>Cloud (AWS)</h3><span class="skill"><span>EC2</span></span><span class="skill"><span>RDS</span></span><span class="skill"><span>S3</span></span><span class="skill"><span>SQS</span></span><span class="skill"><span>Lambda</span></span><span class="skill"><span>IAM</span></span><span class="skill"><span>CloudWatch</span></span><span class="skill"><span>Serverless</span></span><span class="skill"><span>Database migration</span></span><span class="skill"><span>Security</span></span></div><div class="card"><h3>Development</h3><span class="skill"><span>PHP</span></span><span class="skill"><span>Laravel</span></span><span class="skill"><span>CodeIgniter</span></span><span class="skill"><span>Python</span></span><span class="skill"><span>Django</span></span><span class="skill"><span>FastAPI</span></span><span class="skill"><span>JavaScript</span></span><span class="skill"><span>API integrations</span></span></div><div class="card"><h3>Platforms &amp; automation</h3><span class="skill"><span>WordPress</span></span><span class="skill"><span>WooCommerce</span></span><span class="skill"><span>Magento</span></span><span class="skill"><span>Microsoft Power Automate</span></span></div><div class="card"><h3>SEO &amp; business</h3><span class="skill"><span>Technical SEO</span></span><span class="skill"><span>Core Web Vitals</span></span><span class="skill"><span>Structured data</span></span><span class="skill"><span>Sitemaps</span></span><span class="skill"><span>Business development</span></span><span class="skill"><span>Digital transformation</span></span></div></div>
+  </section>
+  <section id="projects" class="rv in">
+    <div class="sh"><span class="no">03</span><h2>What I deliver</h2></div>
+    <div class="pj" id="pjg"><article class="card proj"><div class="q">FOCUS 01</div><h3>Project &amp; delivery management</h3><p>End-to-end ownership of software projects: requirements, planning, team, timeline, release and support.</p><div class="tags"><span>Agile</span><span>SDLC</span><span>Risk management</span></div><div class="ln"></div></article><article class="card proj"><div class="q">FOCUS 02</div><h3>Technical leadership</h3><p>Architecture decisions, code reviews and turning client requirements into clear development plans.</p><div class="tags"><span>Architecture</span><span>Code review</span><span>QA</span></div><div class="ln"></div></article><article class="card proj"><div class="q">FOCUS 03</div><h3>AI &amp; business automation</h3><p>LLM integrations, AI agents, chatbots, document processing and Power Automate workflows.</p><div class="tags"><span>OpenAI</span><span>Claude</span><span>Power Automate</span></div><div class="ln"></div></article><article class="card proj"><div class="q">FOCUS 04</div><h3>AWS cloud solutions</h3><p>Server setup, serverless, queues, database migration, monitoring and secure deployment.</p><div class="tags"><span>EC2</span><span>Lambda</span><span>RDS</span><span>SQS</span></div><div class="ln"></div></article><article class="card proj"><div class="q">FOCUS 05</div><h3>Web, CRM &amp; e-commerce</h3><p>Custom web apps and CRM systems, plus WordPress, WooCommerce and Magento builds.</p><div class="tags"><span>Laravel</span><span>Django</span><span>WooCommerce</span></div><div class="ln"></div></article><article class="card proj"><div class="q">FOCUS 06</div><h3>SEO &amp; performance</h3><p>Technical SEO, Core Web Vitals, structured data, sitemaps and indexing strategy.</p><div class="tags"><span>SEO</span><span>Core Web Vitals</span></div><div class="ln"></div></article></div>
+  </section>
+  <section id="journey" class="rv in">
+    <div class="sh"><span class="no">04</span><h2>Career</h2></div>
+    <div class="two">
+      <div class="card"><h3 style="margin-bottom:16px">🎓 Education</h3><div class="tl" id="edu"><div class="ti"><b>Master's Degree, Information Technology</b><div class="m">2008 – 2015</div><p>K S School of Business Management</p></div></div></div>
+      <div class="card"><h3 style="margin-bottom:16px">💼 Experience</h3><div class="tl" id="exp"><div class="ti"><b>Project Manager</b><div class="m">Logieagle Private Limited, Gandhinagar · April 2024 – Present</div><p>Manage projects end to end, lead cross-functional teams, work with international clients, drive AWS and automation initiatives, interview and mentor.</p></div><div class="ti"><b>Technical Lead</b><div class="m">Logieagle Private Limited · April 2022 – April 2024</div><p>Led development teams, defined technical architecture, managed AWS setup, deployments and database migrations.</p></div><div class="ti"><b>Senior Web Developer</b><div class="m">Logieagle Private Limited · April 2018 – April 2022</div><p>Built scalable web apps in PHP, Laravel and CodeIgniter, plus WordPress, WooCommerce and Magento solutions.</p></div><div class="ti"><b>PHP Web Developer</b><div class="m">TriCore InfoTech Pvt Ltd, Ahmedabad · Nov 2016 – April 2018</div><p>Developed and maintained PHP websites and web applications, databases and web services.</p></div><div class="ti"><b>PHP Web Developer</b><div class="m">Beatle Analytics, Prahladnagar · Aug – Oct 2016</div><p>Built web applications, databases, web services and user interfaces.</p></div><div class="ti"><b>PHP Web Developer</b><div class="m">Icondice Creative Design Agency, Ahmedabad · July 2015 – Aug 2016</div><p>Developed Core PHP websites and converted PSD designs into HTML interfaces.</p></div></div></div>
+    </div>
+    <div class="card" style="margin-top:22px"><h3 style="margin-bottom:8px">⭐ Highlights</h3><ul class="ach" id="ach"><li>11+ years in software, from PHP developer to Project Manager</li><li>Works directly with international clients to turn business needs into technical solutions</li><li>Hires and mentors developers; guides code reviews and quality assurance</li><li>Languages: English, Hindi and Gujarati, all at full professional proficiency</li></ul></div>
+  </section>
+  <section id="contact" class="rv in">
+    <div class="ct">
+      <h2>Let's <mark>work together</mark></h2>
+      <p id="cp">Software, automation or AI — tell me what you need and let's get it delivered on time and on quality.</p>
+      <div class="cta" id="cc"><a class="btn y" href="mailto:gajjarbhavik93@gmail.com">✉ gajjarbhavik93@gmail.com</a><a class="btn c" href="tel:+918460302764">☎ +91 84603 02764</a><a class="btn b" href="https://www.linkedin.com/in/bhavik-gajjar-logieagle/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+    </div>
+  </section>
+  <footer>© <span id="y">2026</span> <span id="fn">Bhavik Gajjar</span></footer>
+</div>
+
+<div class="scrim on" id="scrim"></div>
+<aside class="ed open" id="ed" aria-label="Customize portfolio">
+  <header><b>✎ Customize your portfolio</b><button class="btn" id="eclose" style="padding:4px 12px">✕</button></header>
+  <div class="body" id="ebody"><h4>About you</h4><label for="f_name">Full name</label><input id="f_name" value="Bhavik Gajjar"><label for="f_college">Company</label><input id="f_college" value="Logieagle Private Limited"><label for="f_degree">Current role</label><input id="f_degree" value="Project Manager"><label for="f_startYear">Career start year (e.g. 2015)</label><input id="f_startYear" value="2015"><label for="f_location">Location</label><input id="f_location" value="Ahmedabad Area, India"><label for="f_edu1">Education (short)</label><input id="f_edu1" value="Master's in Information Technology"><label for="f_langs">Languages</label><input id="f_langs" value="English, Hindi, Gujarati"><label for="f_tagline">Hero tagline (one or two sentences)</label><textarea id="f_tagline" rows="2">Project Manager and Technical Lead who leads cross-functional teams delivering web apps, CRM systems, automation and AI-powered products for international clients.</textarea><label for="f_roles">Rotating roles — comma separated</label><input id="f_roles" value="Project Manager, Technical Lead, AI &amp; AWS builder, Team mentor"><label for="f_about">About me — one paragraph per line</label><textarea id="f_about" rows="4">I started in 2015 as a PHP developer and grew through every layer of delivery: Senior Web Developer, Technical Lead and now Project Manager at Logieagle. That path means I can talk to clients about outcomes and to engineers about architecture.
+I manage the full lifecycle: requirements, planning, resourcing, delivery and support. I still get hands-on with AWS, LLM integrations and automation when a project needs it, and I interview candidates and mentor my team.</textarea><label for="f_open">Open to — comma separated</label><input id="f_open" value="Leadership roles, Consulting, International clients"><h4>Links</h4><label for="f_email">Email</label><input id="f_email" value="gajjarbhavik93@gmail.com"><label for="f_phone">Phone</label><input id="f_phone" value="+91 84603 02764"><label for="f_linkedin">LinkedIn URL</label><input id="f_linkedin" value="https://www.linkedin.com/in/bhavik-gajjar-logieagle/"><label for="f_github">GitHub URL</label><input id="f_github" value=""><label for="f_resume">Resume link (PDF URL or file name)</label><input id="f_resume" value=""><label for="f_photo">Photo link or file name (optional)</label><input id="f_photo" value=""><h4>Skills, expertise &amp; career</h4><label for="f_skills">Skills — one group per line<small>Format:  Group: Skill, Skill, Skill<br>(add :1 to :5 after a skill to show a level)</small></label><textarea id="f_skills" rows="6">Leadership: Agile project management, SDLC ownership, Requirements analysis, Technical architecture, Resource planning, Risk management, Client communication, Code reviews &amp; QA, Hiring &amp; mentoring
+AI &amp; LLM: Generative AI, OpenAI API, Anthropic Claude API, AI agents, Chatbots, Prompt engineering, Document processing, LLM evaluation, Hallucination detection
+Cloud (AWS): EC2, RDS, S3, SQS, Lambda, IAM, CloudWatch, Serverless, Database migration, Security
+Development: PHP, Laravel, CodeIgniter, Python, Django, FastAPI, JavaScript, API integrations
+Platforms &amp; automation: WordPress, WooCommerce, Magento, Microsoft Power Automate
+SEO &amp; business: Technical SEO, Core Web Vitals, Structured data, Sitemaps, Business development, Digital transformation</textarea><label for="f_projects">What I deliver — one per line<small>Format:  Title | Description | Tag1, Tag2 | link | link</small></label><textarea id="f_projects" rows="6">Project &amp; delivery management | End-to-end ownership of software projects: requirements, planning, team, timeline, release and support. | Agile, SDLC, Risk management | |
+Technical leadership | Architecture decisions, code reviews and turning client requirements into clear development plans. | Architecture, Code review, QA | |
+AI &amp; business automation | LLM integrations, AI agents, chatbots, document processing and Power Automate workflows. | OpenAI, Claude, Power Automate | |
+AWS cloud solutions | Server setup, serverless, queues, database migration, monitoring and secure deployment. | EC2, Lambda, RDS, SQS | |
+Web, CRM &amp; e-commerce | Custom web apps and CRM systems, plus WordPress, WooCommerce and Magento builds. | Laravel, Django, WooCommerce | |
+SEO &amp; performance | Technical SEO, Core Web Vitals, structured data, sitemaps and indexing strategy. | SEO, Core Web Vitals | |</textarea><label for="f_education">Education — one per line<small>Format:  Degree | Institute | Years | Score</small></label><textarea id="f_education" rows="3">Master's Degree, Information Technology | K S School of Business Management | 2008 – 2015 |</textarea><label for="f_experience">Experience — one per line<small>Format:  Role | Company | Period | What you did</small></label><textarea id="f_experience" rows="8">Project Manager | Logieagle Private Limited, Gandhinagar | April 2024 – Present | Manage projects end to end, lead cross-functional teams, work with international clients, drive AWS and automation initiatives, interview and mentor.
+Technical Lead | Logieagle Private Limited | April 2022 – April 2024 | Led development teams, defined technical architecture, managed AWS setup, deployments and database migrations.
+Senior Web Developer | Logieagle Private Limited | April 2018 – April 2022 | Built scalable web apps in PHP, Laravel and CodeIgniter, plus WordPress, WooCommerce and Magento solutions.
+PHP Web Developer | TriCore InfoTech Pvt Ltd, Ahmedabad | Nov 2016 – April 2018 | Developed and maintained PHP websites and web applications, databases and web services.
+PHP Web Developer | Beatle Analytics, Prahladnagar | Aug – Oct 2016 | Built web applications, databases, web services and user interfaces.
+PHP Web Developer | Icondice Creative Design Agency, Ahmedabad | July 2015 – Aug 2016 | Developed Core PHP websites and converted PSD designs into HTML interfaces.</textarea><label for="f_achievements">Highlights — one per line</label><textarea id="f_achievements" rows="4">11+ years in software, from PHP developer to Project Manager
+Works directly with international clients to turn business needs into technical solutions
+Hires and mentors developers; guides code reviews and quality assurance
+Languages: English, Hindi and Gujarati, all at full professional proficiency</textarea></div>
+  <div class="foot">
+    <button class="btn m" id="esave">Save &amp; preview</button>
+    <button class="btn y" id="eexp">⬇ Export website</button>
+    <button class="btn" id="ereset">Reset</button>
+  </div>
+</aside>
+<div class="toast" id="toast">Saved — your portfolio is updated ✓</div>
+
+<script id="pdata" type="application/json">{"name":"Bhavik Gajjar","college":"Logieagle Private Limited","degree":"Project Manager","startYear":2015,"location":"Ahmedabad Area, India","edu1":"Master's in Information Technology","langs":"English, Hindi, Gujarati","tagline":"Project Manager and Technical Lead who leads cross-functional teams delivering web apps, CRM systems, automation and AI-powered products for international clients.","roles":"Project Manager, Technical Lead, AI & AWS builder, Team mentor","about":"I started in 2015 as a PHP developer and grew through every layer of delivery: Senior Web Developer, Technical Lead and now Project Manager at Logieagle. That path means I can talk to clients about outcomes and to engineers about architecture.\nI manage the full lifecycle: requirements, planning, resourcing, delivery and support. I still get hands-on with AWS, LLM integrations and automation when a project needs it, and I interview candidates and mentor my team.","open":"Leadership roles, Consulting, International clients","email":"gajjarbhavik93@gmail.com","phone":"+91 84603 02764","linkedin":"https://www.linkedin.com/in/bhavik-gajjar-logieagle/","github":"","resume":"","photo":"","skills":"Leadership: Agile project management, SDLC ownership, Requirements analysis, Technical architecture, Resource planning, Risk management, Client communication, Code reviews & QA, Hiring & mentoring\nAI & LLM: Generative AI, OpenAI API, Anthropic Claude API, AI agents, Chatbots, Prompt engineering, Document processing, LLM evaluation, Hallucination detection\nCloud (AWS): EC2, RDS, S3, SQS, Lambda, IAM, CloudWatch, Serverless, Database migration, Security\nDevelopment: PHP, Laravel, CodeIgniter, Python, Django, FastAPI, JavaScript, API integrations\nPlatforms & automation: WordPress, WooCommerce, Magento, Microsoft Power Automate\nSEO & business: Technical SEO, Core Web Vitals, Structured data, Sitemaps, Business development, Digital transformation","projects":"Project & delivery management | End-to-end ownership of software projects: requirements, planning, team, timeline, release and support. | Agile, SDLC, Risk management | |\nTechnical leadership | Architecture decisions, code reviews and turning client requirements into clear development plans. | Architecture, Code review, QA | |\nAI & business automation | LLM integrations, AI agents, chatbots, document processing and Power Automate workflows. | OpenAI, Claude, Power Automate | |\nAWS cloud solutions | Server setup, serverless, queues, database migration, monitoring and secure deployment. | EC2, Lambda, RDS, SQS | |\nWeb, CRM & e-commerce | Custom web apps and CRM systems, plus WordPress, WooCommerce and Magento builds. | Laravel, Django, WooCommerce | |\nSEO & performance | Technical SEO, Core Web Vitals, structured data, sitemaps and indexing strategy. | SEO, Core Web Vitals | |","education":"Master's Degree, Information Technology | K S School of Business Management | 2008 – 2015 |","experience":"Project Manager | Logieagle Private Limited, Gandhinagar | April 2024 – Present | Manage projects end to end, lead cross-functional teams, work with international clients, drive AWS and automation initiatives, interview and mentor.\nTechnical Lead | Logieagle Private Limited | April 2022 – April 2024 | Led development teams, defined technical architecture, managed AWS setup, deployments and database migrations.\nSenior Web Developer | Logieagle Private Limited | April 2018 – April 2022 | Built scalable web apps in PHP, Laravel and CodeIgniter, plus WordPress, WooCommerce and Magento solutions.\nPHP Web Developer | TriCore InfoTech Pvt Ltd, Ahmedabad | Nov 2016 – April 2018 | Developed and maintained PHP websites and web applications, databases and web services.\nPHP Web Developer | Beatle Analytics, Prahladnagar | Aug – Oct 2016 | Built web applications, databases, web services and user interfaces.\nPHP Web Developer | Icondice Creative Design Agency, Ahmedabad | July 2015 – Aug 2016 | Developed Core PHP websites and converted PSD designs into HTML interfaces.","achievements":"11+ years in software, from PHP developer to Project Manager\nWorks directly with international clients to turn business needs into technical solutions\nHires and mentors developers; guides code reviews and quality assurance\nLanguages: English, Hindi and Gujarati, all at full professional proficiency"}</script>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>{u=(u||'').trim();if(!u)return'';if(/^(mailto:|tel:)/i.test(u))return u;if(/^https?:\/\//i.test(u))return u;if(/^[a-z][a-z0-9+.-]*:/i.test(u))return'';return 'https://'+u};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2400)};
+
+/* ================= DEFAULT (sample) DATA — or use ✎ Customize ================= */
+const DEFAULT={
+ name:"Bhavik Gajjar", college:"Logieagle Private Limited", degree:"Project Manager", startYear:2015, location:"Greater Ahmedabad Area, India",
+ edu1:"Master's in Information Technology", langs:"English, Hindi, Gujarati",
+ tagline:"Project Manager and Technical Lead who leads cross-functional teams delivering web apps, CRM systems, automation and AI-powered products for international clients.",
+ roles:"Project Manager, Technical Lead, AI & AWS builder, Team mentor",
+ about:"I started in 2015 as a PHP developer and grew through every layer of delivery: Senior Web Developer, Technical Lead and now Project Manager at Logieagle. That path means I can talk to clients about outcomes and to engineers about architecture.\nI manage the full lifecycle: requirements, planning, resourcing, delivery and support. I still get hands-on with AWS, LLM integrations and automation when a project needs it, and I interview candidates and mentor my team.",
+ open:"Leadership roles, Consulting, International clients",
+ email:"gajjarbhavik93@gmail.com", phone:"+91 84603 02764", linkedin:"https://www.linkedin.com/in/bhavik-gajjar-logieagle/", github:"", resume:"", photo:"",
+ skills:"Leadership: Agile project management, SDLC ownership, Requirements analysis, Technical architecture, Resource planning, Risk management, Client communication, Code reviews & QA, Hiring & mentoring\nAI & LLM: Generative AI, OpenAI API, Anthropic Claude API, AI agents, Chatbots, Prompt engineering, Document processing, LLM evaluation, Hallucination detection\nCloud (AWS): EC2, RDS, S3, SQS, Lambda, IAM, CloudWatch, Serverless, Database migration, Security\nDevelopment: PHP, Laravel, CodeIgniter, Python, Django, FastAPI, JavaScript, API integrations\nPlatforms & automation: WordPress, WooCommerce, Magento, Microsoft Power Automate\nSEO & business: Technical SEO, Core Web Vitals, Structured data, Sitemaps, Business development, Digital transformation",
+ projects:"Project & delivery management | End-to-end ownership of software projects: requirements, planning, team, timeline, release and support. | Agile, SDLC, Risk management | |\nTechnical leadership | Architecture decisions, code reviews and turning client requirements into clear development plans. | Architecture, Code review, QA | |\nAI & business automation | LLM integrations, AI agents, chatbots, document processing and Power Automate workflows. | OpenAI, Claude, Power Automate | |\nAWS cloud solutions | Server setup, serverless, queues, database migration, monitoring and secure deployment. | EC2, Lambda, RDS, SQS | |\nWeb, CRM & e-commerce | Custom web apps and CRM systems, plus WordPress, WooCommerce and Magento builds. | Laravel, Django, WooCommerce | |\nSEO & performance | Technical SEO, Core Web Vitals, structured data, sitemaps and indexing strategy. | SEO, Core Web Vitals | |",
+ education:"Master's Degree, Information Technology | K S School of Business Management | 2008 – 2015 |",
+ experience:"Project Manager | Logieagle Private Limited, Gandhinagar | April 2024 – Present | Manage projects end to end, lead cross-functional teams, work with international clients, drive AWS and automation initiatives, interview and mentor.\nTechnical Lead | Logieagle Private Limited | April 2022 – April 2024 | Led development teams, defined technical architecture, managed AWS setup, deployments and database migrations.\nSenior Web Developer | Logieagle Private Limited | April 2018 – April 2022 | Built scalable web apps in PHP, Laravel and CodeIgniter, plus WordPress, WooCommerce and Magento solutions.\nPHP Web Developer | TriCore InfoTech Pvt Ltd, Ahmedabad | Nov 2016 – April 2018 | Developed and maintained PHP websites and web applications, databases and web services.\nPHP Web Developer | Beatle Analytics, Prahladnagar | Aug – Oct 2016 | Built web applications, databases, web services and user interfaces.\nPHP Web Developer | Icondice Creative Design Agency, Ahmedabad | July 2015 – Aug 2016 | Developed Core PHP websites and converted PSD designs into HTML interfaces.",
+ achievements:"11+ years in software, from PHP developer to Project Manager\nWorks directly with international clients to turn business needs into technical solutions\nHires and mentors developers; guides code reviews and quality assurance\nLanguages: English, Hindi and Gujarati, all at full professional proficiency"
+};
+let DATA=Object.assign({},DEFAULT);
+const embedded=(()=>{try{return JSON.parse($('#pdata').textContent||'{}')}catch(e){return{}}})();
+const exported=Object.keys(embedded).length>0;
+if(exported){DATA=Object.assign({},DEFAULT,embedded);document.body.dataset.export='1'}
+else{try{const s=localStorage.getItem('bhavik-portfolio');if(s)DATA=Object.assign({},DEFAULT,JSON.parse(s))}catch(e){}}
+
+/* ---------- parsers ---------- */
+const lines=t=>String(t||'').split('\n').map(x=>x.trim()).filter(Boolean);
+const parts=l=>l.split('|').map(x=>x.trim());
+const csv=t=>String(t||'').split(',').map(x=>x.trim()).filter(Boolean);
+function parseSkills(t){return lines(t).map(l=>{const i=l.indexOf(':');const cat=i>-1?l.slice(0,i).trim():'Skills';const rest=i>-1?l.slice(i+1):l;
+ return{cat,items:csv(rest).map(s=>{const m=s.match(/^(.*?)(?::\s*([1-5]))?$/);return{n:m[1].trim(),l:m[2]?+m[2]:0}})}})}
+
+/* ---------- render ---------- */
+let roleTimer;
+function render(){
+ const D=DATA,yrs=Math.max(0,new Date().getFullYear()-(+D.startYear||2015)),first=(D.name||'Your Name').trim().split(/\s+/)[0],ini=(D.name||'YN').trim().split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
+ document.title=`${D.name} — Project Manager & Technical Lead`;
+ $('#lg').textContent=ini;$('#lgn').textContent=D.name;$('#fn').textContent=D.name;$('#y').textContent=new Date().getFullYear();
+ $('#stk').textContent=`🧭 ${yrs}+ years in software`;
+ $('#h1').innerHTML=`Hi, I'm <mark>${esc(first)}</mark> 👋`;
+ $('#tag').textContent=D.tagline;
+ const roles=csv(D.roles).length?csv(D.roles):['Developer'];
+ clearInterval(roleTimer);let ri=0,ci=0,del=false;const rl=$('#rl');
+ roleTimer=setInterval(()=>{const w=roles[ri%roles.length];if(!del){ci++;rl.textContent=w.slice(0,ci);if(ci>=w.length){del=true;ci=w.length+8}}else{ci--;if(ci<=w.length)rl.textContent=w.slice(0,Math.max(0,ci));if(ci<=0){del=false;ri++;ci=0}}},95);
+ rl.textContent=roles[0];
+ // CTAs
+ const res=url(D.resume);
+ $('#hcta').innerHTML=`<a class="btn y" href="#projects">What I deliver →</a>${res?`<a class="btn b" href="${esc(res)}" target="_blank" rel="noopener" download>⬇ Resume</a>`:''}<a class="btn" href="#contact" id="hire">Let's talk 🎉</a>`;
+ $('#hire').onclick=()=>confetti();
+ $('#open').innerHTML=csv(D.open).map(x=>`<span>${esc(x)}</span>`).join('');
+ // card
+ $('#av').innerHTML=D.photo&&url(D.photo)?`<img src="${esc(url(D.photo))}" alt="${esc(D.name)}">`:esc(ini);
+ $('#pn').textContent=D.name;$('#ps').textContent=`${D.degree} · ${D.college}`;
+ setTimeout(()=>$('#xp').style.width='100%',300);
+ $('#xpt').textContent=`${yrs}+ years · Level 4`;
+ // marquee
+ const sk=parseSkills(D.skills),all=sk.flatMap(g=>g.items.map(i=>i.n));
+ $('#mq').innerHTML=(all.concat(['Open to work']).map(x=>`<span>★ ${esc(x)}</span>`).join('')).repeat(3);
+ // about
+ $('#abt').innerHTML=lines(D.about).map(p=>`<p>${esc(p)}</p>`).join('');
+ $('#facts').innerHTML=[['Company',D.college],['Role',D.degree],['Experience',`${yrs}+ years (since ${D.startYear})`],['Location',D.location],['Education',D.edu1],['Languages',D.langs]].filter(x=>x[1]).map(x=>`<div><span>${x[0]}</span><b>${esc(x[1])}</b></div>`).join('');
+ // skills
+ $('#skg').innerHTML=sk.map(g=>`<div class="card"><h3>${esc(g.cat)}</h3>${g.items.map(i=>`<span class="skill"><span>${esc(i.n)}</span>${i.l?`<span class="pips" title="${i.l}/5">${[1,2,3,4,5].map(k=>`<i class="${k<=i.l?'on':''}"></i>`).join('')}</span>`:''}</span>`).join('')}</div>`).join('');
+ // projects
+ $('#pjg').innerHTML=lines(D.projects).map((l,i)=>{const p=parts(l),g=url(p[3]),d=url(p[4]);
+  return `<article class="card proj"><div class="q">FOCUS ${String(i+1).padStart(2,'0')}</div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p><div class="tags">${csv(p[2]).map(t=>`<span>${esc(t)}</span>`).join('')}</div><div class="ln">${g?`<a href="${esc(g)}" target="_blank" rel="noopener">Code ↗</a>`:''}${d?`<a href="${esc(d)}" target="_blank" rel="noopener">Live demo ↗</a>`:''}</div></article>`}).join('');
+ // journey
+ const tl=(t,f)=>lines(t).map(l=>f(parts(l))).join('');
+ $('#edu').innerHTML=tl(D.education,p=>`<div class="ti"><b>${esc(p[0])}</b><div class="m">${esc(p[2]||'')}${p[3]?' · '+esc(p[3]):''}</div><p>${esc(p[1]||'')}</p></div>`);
+ $('#exp').innerHTML=tl(D.experience,p=>`<div class="ti"><b>${esc(p[0])}</b><div class="m">${esc(p[1]||'')}${p[2]?' · '+esc(p[2]):''}</div><p>${esc(p[3]||'')}</p></div>`);
+ $('#ach').innerHTML=lines(D.achievements).map(a=>`<li>${esc(a)}</li>`).join('');
+ // contact
+ const em=D.email?`<a class="btn y" href="mailto:${esc(D.email)}">✉ ${esc(D.email)}</a>`:'';
+ const ph=D.phone?`<a class="btn c" href="tel:${esc(D.phone.replace(/[^+\d]/g,''))}">☎ ${esc(D.phone)}</a>`:'';
+ const li=url(D.linkedin)?`<a class="btn b" href="${esc(url(D.linkedin))}" target="_blank" rel="noopener">LinkedIn ↗</a>`:'';
+ const gh=url(D.github)?`<a class="btn m" href="${esc(url(D.github))}" target="_blank" rel="noopener">GitHub ↗</a>`:'';
+ $('#cc').innerHTML=em+ph+li+gh+(res?`<a class="btn m" href="${esc(res)}" target="_blank" rel="noopener">⬇ Resume</a>`:'');
+ }
+render();
+
+/* ---------- reveal ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ---------- confetti ---------- */
+function confetti(){const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+ const cols=['#ffd23f','#ff6b6b','#4f8cff','#35d6a2','#a78bfa'];
+ const P=Array.from({length:140},()=>({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*16,vy:-Math.random()*15-4,s:5+Math.random()*7,c:cols[Math.random()*5|0],r:Math.random()*6,vr:(Math.random()-.5)*.4}));
+ let f=0;(function t(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore()});
+  if(++f<130&&!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(t);else x.clearRect(0,0,c.width,c.height)})()}
+
+/* ---------- editor ---------- */
+const FIELDS=[
+ ['h','About you'],
+ ['name','Full name'],['college','Company'],['degree','Current role'],['startYear','Career start year (e.g. 2015)'],['location','Location'],['edu1','Education (short)'],['langs','Languages'],
+ ['tagline','Hero tagline (one or two sentences)','t2'],
+ ['roles','Rotating roles — comma separated','i'],
+ ['about','About me — one paragraph per line','t4'],
+ ['open','Open to — comma separated','i'],
+ ['h','Links'],
+ ['email','Email'],['phone','Phone'],['linkedin','LinkedIn URL'],['github','GitHub URL'],['resume','Resume link (PDF URL or file name)'],['photo','Photo link or file name (optional)'],
+ ['h','Skills, expertise & career'],
+ ['skills','Skills — one group per line','t6','Format:  Group: Skill, Skill, Skill\n(add :1 to :5 after a skill to show a level)'],
+ ['projects','What I deliver — one per line','t6','Format:  Title | Description | Tag1, Tag2 | link | link'],
+ ['education','Education — one per line','t3','Format:  Degree | Institute | Years | Score'],
+ ['experience','Experience — one per line','t8','Format:  Role | Company | Period | What you did'],
+ ['achievements','Highlights — one per line','t4']
+];
+function buildEditor(){$('#ebody').innerHTML=FIELDS.map(f=>{if(f[0]=='h')return `<h4>${f[1]}</h4>`;
+  const [k,l,t,h]=f,v=esc(DATA[k]),hint=h?`<small>${esc(h).replace(/\n/g,'<br>')}</small>`:'';
+  if(t&&t[0]=='t')return `<label for="f_${k}">${l}${hint}</label><textarea id="f_${k}" rows="${t.slice(1)}">${v}</textarea>`;
+  return `<label for="f_${k}">${l}${hint}</label><input id="f_${k}" value="${v}">`}).join('')}
+function collect(){const o={};FIELDS.forEach(f=>{if(f[0]=='h')return;o[f[0]]=$('#f_'+f[0]).value});o.startYear=+o.startYear||DEFAULT.startYear;return o}
+const edOpen=v=>{if(v)buildEditor();$('#ed').classList.toggle('open',v);$('#scrim').classList.toggle('on',v)};
+$('#cust').onclick=()=>edOpen(true);$('#eclose').onclick=()=>edOpen(false);$('#scrim').onclick=()=>edOpen(false);
+$('#esave').onclick=()=>{DATA=Object.assign({},DEFAULT,collect());try{localStorage.setItem('bhavik-portfolio',JSON.stringify(DATA))}catch(e){}render();edOpen(false);toast('Saved — your portfolio is updated ✓')};
+$('#ereset').onclick=()=>{if(!confirm('Reset to the sample portfolio? Your saved details will be removed.'))return;try{localStorage.removeItem('bhavik-portfolio')}catch(e){}DATA=Object.assign({},DEFAULT);render();buildEditor();toast('Reset to sample')};
+$('#eexp').onclick=()=>{DATA=Object.assign({},DEFAULT,collect());try{localStorage.setItem('bhavik-portfolio',JSON.stringify(DATA))}catch(e){}render();
+ $('#pdata').textContent=JSON.stringify(DATA).replace(/</g,'\\u003c');
+ const html='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+ $('#pdata').textContent='{}';
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='index.html';document.body.appendChild(a);a.click();a.remove();
+ toast('Downloaded index.html — upload it to Netlify/Vercel/GitHub Pages')};
+addEventListener('keydown',e=>{if(e.key=='Escape')edOpen(false)});
+</script>
+
+
+</body></html>
